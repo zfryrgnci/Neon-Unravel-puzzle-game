@@ -1,8 +1,11 @@
 # 🪢 Neon Unravel
 
-### 🔗 Explore the App
+**Tangle puzzler — steer snaking light-strands out of packed grids.**
 
-**▶️ [Play it live in your browser](https://zfryrgnci.github.io/Neon-Unravel-puzzle-game/)** — a fully playable tangle puzzler built with pure HTML5 Canvas. Works on desktop and mobile.
+[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Neon%20Unravel-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.refaz.neonunravel)
+
+> Currently in **closed testing** on Google Play. The link above opens the listing;
+> you need to be on the tester list to install.
 
 ---
 
@@ -63,7 +66,9 @@ The interesting problem here isn't rendering — it's **guaranteeing every gener
 
 ### 📱 Google Play
 
-Launching on Google Play soon.
+https://play.google.com/store/apps/details?id=com.refaz.neonunravel
+
+Currently in closed testing on Google Play.
 
 ---
 
